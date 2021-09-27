@@ -6,6 +6,14 @@ il s'agit d'une liste commune reprenant toutes les définitions des mots devant 
 
 - Il est demandé que toutes les définitions restent **simples** et surtout **compréhensibles**.
 - Quand c'est possible, ajouter des **synonymes** ainsi que des **exemples** de phrase qui reprennent le mot en question dans son contexte. 
+
+-lorsque vous apportez une modification à la liste, merci de bien vouloir covher l'option "pull request"
+
+## format des mots et des définitions: 
+  
+ ### mot
+- Def: ta définition
+- Ex: Ton example
   
 
 
