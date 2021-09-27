@@ -11,9 +11,9 @@ il s'agit d'une liste commune reprenant toutes les définitions des mots devant 
 
 ## format des mots et des définitions: 
   
- ### mot
-- Def: ta définition
-- Ex: Ton example
+ (3 fois #) mot 
+- (tiret) Def: ta définition
+- (tiret) Ex: Ton example
   
 
 
